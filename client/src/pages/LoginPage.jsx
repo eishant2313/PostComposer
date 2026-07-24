@@ -75,6 +75,31 @@ function LoginPage() {
           Sign in
         </Button>
       </form>
+
+      <div className="mt-6 pt-4 border-t border-gray-200">
+        <p className="text-xs font-semibold text-gray-500 uppercase tracking-wider text-center mb-3">
+          Instant Web Demo Access
+        </p>
+        <div className="grid grid-cols-2 gap-2">
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={() => onSubmit({ email: 'admin@postcomposer.dev', password: 'password123' })}
+          >
+            Demo Admin
+          </Button>
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={() => onSubmit({ email: 'editor@postcomposer.dev', password: 'password123' })}
+          >
+            Demo Editor
+          </Button>
+        </div>
+      </div>
+
       <p className="mt-6 text-center text-sm text-gray-500">
         Don&apos;t have an account?{' '}
         <Link to="/register" className="font-medium text-brand-600 hover:text-brand-700">
